@@ -1,0 +1,1 @@
+export function PageHeader({ title, description }: { title: string; description?: string }) { return <div className="mb-6"><h2 className="text-3xl font-bold text-slate-800">{title}</h2>{description ? <p className="mt-2 text-slate-600 leading-7">{description}</p> : null}</div>; }

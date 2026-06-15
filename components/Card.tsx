@@ -1,0 +1,1 @@
+export function Card({ title, children }: { title?: string; children: React.ReactNode }) { return <section className="rounded-2xl bg-white p-5 shadow-sm border border-slate-100">{title ? <h3 className="font-bold text-lg mb-3">{title}</h3> : null}{children}</section>; }
